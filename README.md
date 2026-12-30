@@ -1,6 +1,10 @@
 # Rob · Software engineer
 
-I build Python services, geospatial applications and simulations. I use AI coding tools to explore implementations, then check the results against explicit failure cases. Two examples below show how I test the boundaries between users and how I test the reviewer itself.
+I build Python services, geospatial applications and simulations. I use AI coding tools to explore implementations, then check the results against explicit failure cases.
+
+**How I organized this portfolio**
+
+I used AI to group related projects and frame each one around an engineering question. For example, “Can two tenants share a cached response?” leads directly to the Layer8 code and the test that checks how it separates tenants.
 
 ## Two Python projects to explore
 
