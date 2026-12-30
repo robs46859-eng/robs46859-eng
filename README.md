@@ -2,9 +2,8 @@
 
 I build Python services, geospatial applications and simulations. I use AI coding tools to explore implementations, then check the results against explicit failure cases.
 
-**How I organized this portfolio**
-
-I used AI to group related projects and frame each one around an engineering question. For example, “Can two tenants share a cached response?” leads directly to the Layer8 code and the test that checks how it separates tenants.
+> **How I used AI**  
+> I used AI to write this statement and design the visual layout of this GitHub profile. It helped me write my bio, arrange the pinned projects and link each engineering question to code, tests or a case study.
 
 ## Two Python projects to explore
 
